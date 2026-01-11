@@ -2,9 +2,9 @@ module github.com/censys/scan-takehome
 
 go 1.20
 
-require cloud.google.com/go/pubsub v1.33.0
-
 require (
+	cloud.google.com/go/pubsub v1.33.0
+	modernc.org/sqlite v1.28.0
 	cloud.google.com/go v0.110.2 // indirect
 	cloud.google.com/go/compute v1.19.3 // indirect
 	cloud.google.com/go/compute/metadata v0.2.3 // indirect
